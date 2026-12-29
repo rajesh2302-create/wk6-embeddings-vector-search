@@ -77,3 +77,4 @@ curl -X DELETE http://127.0.0 \
 1. **Scanned PDFs:** Image-only PDFs without an OCR text layer return `400 Bad Request`.
 2. **In-Memory ChromaDB:** Current `chromadb.Client()` resets on server restart (use `PersistentClient` for production).
 3. **Dense-Only Retrieval:** Exact keyword/acronym queries (e.g., `"wfh"`) have lower similarity scores than hybrid BM25 + dense search.
+complete
