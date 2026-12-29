@@ -1,0 +1,39 @@
+{
+  "results": [
+    {
+      "source": "leave_policy.pdf",
+      "page": 4,
+      "section": "Annual Leave",
+      "score": 0.7145,
+      "text": "Employees are entitled to 20 days of paid annual leave per calendar year. Leave requests must be submitted 7 days in advance."
+    },
+    {
+      "source": "leave_policy.pdf",
+      "page": 5,
+      "section": "Sick Leave",
+      "score": 0.4249,
+      "text": "Sick leave up to 10 days is covered with medical certificate submission for absences exceeding 2 consecutive days."
+    },
+    {
+      "source": "hr_handbook_01.docx",
+      "page": 1,
+      "section": "Hybrid Work Policy",
+      "score": 0.231,
+      "text": "Remote work is permitted up to 3 days a week upon manager approval and reliable internet availability."
+    },
+    {
+      "source": "security_guidelines.pdf",
+      "page": 2,
+      "section": "Access Control",
+      "score": 0.1295,
+      "text": "All production API keys must be rotated every 90 days and stored in an encrypted vault."
+    },
+    {
+      "source": "release_notes.txt",
+      "page": 1,
+      "section": "Changelog",
+      "score": 0,
+      "text": "Version 2.4 introduces faster vector indexing and support for metadata filtering across document types."
+    }
+  ]
+}
